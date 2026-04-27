@@ -3,6 +3,8 @@
 A fully responsive personal portfolio styled as a faithful Wikipedia (Vector 2022 skin) article. 
 Built with Vite, React 18, TypeScript and Tailwind CSS.
 
+https://adwaiy2912.github.io/portfolio/
+
 > *From Adwaiypedia, the free encyclopedia.*
 
 ## Features
