@@ -1,0 +1,32 @@
+export const skills = {
+  languages: [
+    "Python",
+    "C / C++",
+    "Java",
+    "SQL",
+    "Go",
+    "TypeScript",
+    "JavaScript",
+    "HTML / CSS",
+  ],
+  technologies: [
+    "AWS",
+    "Git",
+    "Node.js",
+    "Linux",
+    "MongoDB",
+    "Redis",
+    "MySQL",
+    "PostgreSQL",
+    "Supabase",
+  ],
+  frameworks: [
+    "React",
+    "Express",
+    "FastAPI",
+    "Spring Boot",
+    "Postman",
+    "Bootstrap",
+    "Tailwind CSS",
+  ],
+} as const;
