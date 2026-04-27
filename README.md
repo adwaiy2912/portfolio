@@ -1,8 +1,7 @@
 # Adwaiypedia
 
-A fully responsive personal portfolio for **Adwaiy Singh**, styled as a faithful
-Wikipedia (Vector 2022 skin) article. Built with Vite, React 18, TypeScript and
-Tailwind CSS.
+A fully responsive personal portfolio styled as a faithful Wikipedia (Vector 2022 skin) article. 
+Built with Vite, React 18, TypeScript and Tailwind CSS.
 
 > *From Adwaiypedia, the free encyclopedia.*
 
