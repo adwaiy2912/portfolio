@@ -19,7 +19,7 @@ export const profile = {
       linkedinHandle: "adwaiy-singh",
       email: "adwaiy.mitmpl2022@learner.manipal.edu",
       legacySite: "https://adwaiy2912.github.io/portfolio/",
-      resumePdf: "/Adwaiy_Singh_Resume.pdf",
+      resumePdf: `${baseUrl}Adwaiy_Singh_Resume.pdf`,
       sourceRepo: "https://github.com/adwaiy2912/portfolio",
    },
    categories: [
